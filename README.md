@@ -4,7 +4,7 @@ A static marketing website for managed offshore staffing, serving New Zealand an
 
 ## Stack and development
 
-Astro, TypeScript, semantic HTML and responsive CSS. No UI framework or database; the enquiry form uses a small PHP email endpoint. No third-party browser runtime scripts. Use Node 22.12+ (built locally with Node 24) and npm.
+Astro, TypeScript, semantic HTML and responsive CSS. No UI framework or database; the enquiry form uses a small PHP email endpoint. No third-party browser runtime scripts. Use Node 22.23.4+ (built locally with Node 24) and npm.
 
 ```sh
 npm install
